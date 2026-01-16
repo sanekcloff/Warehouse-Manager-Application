@@ -6,6 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Start project");
+            Console.WriteLine("Suivirin progulyal vchera 3 pari");
         }
     }
 }
